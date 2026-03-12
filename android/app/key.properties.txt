@@ -1,0 +1,4 @@
+storePassword=LeenOdh@1802
+keyPassword=LeenOdeh@1802
+keyAlias=my-key-alias
+storeFile=my-release-key.keystore
